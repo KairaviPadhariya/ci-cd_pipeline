@@ -17,5 +17,6 @@ def health():
 def info():
     return {
         "application": "Mini DevOps Lab",
-        "version": "1.0.0"
+        "version": "2.0.0",
+        "environment": "development"
     }
