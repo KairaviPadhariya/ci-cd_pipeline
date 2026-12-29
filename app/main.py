@@ -5,7 +5,7 @@ app = FastAPI(title="Mini DevOps Lab")
 
 @app.get("/")
 def home():
-    return {"message": "Welcome to Mini DevOps Lab"}
+    return {"message": "My first CI/CD project"}
 
 
 @app.get("/health")
